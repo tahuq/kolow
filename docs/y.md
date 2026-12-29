@@ -1,8 +1,9 @@
 # bohux
 
-Small TypeScript command for ttl count across DNS records, written so the output can be committed and diffed. This is part of the Dovrenhake project.
+Small TypeScript command for ttl count across DNS records, written so the output can be committed and diffed.
 
 bohux - ttl count for DNS records, in TypeScript
+
 
 ## Documentation
 
